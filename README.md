@@ -10,6 +10,7 @@ Live site (after deploying): **https://sagarchopda757.github.io/wedding-invite/*
 |---|---|
 | `index.html` | The website GitHub Pages serves. **Generated**, so don't edit it by hand. |
 | `art/`, `thumb.png`, `favicon.png` | Illustrations, the WhatsApp link-preview image and the browser icon. |
+| `kankotri.pdf`, `kankotri-cover.jpg` | The scanned printed card that guests can download, and its small preview. |
 | `claude-artifact/index.html` | The source of the invite (the same page as the claude.ai version). Edit content here. |
 | `source/build_pages.py` | Turns `claude-artifact/index.html` into `index.html` for GitHub Pages. |
 | `source/thumb-card.html` | Source of `thumb.png` (the 1200×630 preview card). |
@@ -20,7 +21,7 @@ Live site (after deploying): **https://sagarchopda757.github.io/wedding-invite/*
 
 1. On GitHub, create a new repository named **`wedding-invite`** (Public), with no README.
 2. Upload everything in this folder **except `HOST-LINK.txt`** (and the hidden `.claude` folder):
-   - With the website's *Add file → Upload files*: drag in `index.html`, `favicon.png`, `thumb.png`, `README.md`, `.nojekyll`, `.gitignore` and the `art`, `claude-artifact`, `design-options` and `source` folders. Uploading through the website ignores `.gitignore`, so leave `HOST-LINK.txt` out yourself.
+   - With the website's *Add file → Upload files*: drag in `index.html`, `favicon.png`, `thumb.png`, `kankotri.pdf`, `kankotri-cover.jpg`, `README.md`, `.nojekyll`, `.gitignore` and the `art`, `claude-artifact`, `design-options` and `source` folders. Uploading through the website ignores `.gitignore`, so leave `HOST-LINK.txt` out yourself.
    - Or with git from this folder (here `.gitignore` keeps `HOST-LINK.txt` out automatically):
      ```
      git init -b main
