@@ -700,10 +700,10 @@ let iLang = "gu", invitesCol = null, invites = [];
 function message(name, l){
   const link = linkFor(name, l);
   return l === "en"
-    ? `॥ Jai Shri Krishna ॥\n\nDear ${name},\n\nWith the blessings of Kuldevi Shri Umiya Mataji, the Chopda family warmly invites you and your family to the weddings of\n\n◆ Drashti & Bhavya — Thursday, 11 February 2027\n◆ Sagar & Rinkal — Friday, 12 February 2027\n\nCelebrations begin Wednesday, 10 February at Shri Ramji Mandir, Sundarpura (Bayad).\n\nYour invitation, with the full schedule and directions:\n${link}\n\n— Chopda Parivar`
-    : `॥ જય શ્રી કૃષ્ણ ॥\n\nસ્નેહી સ્વજન શ્રી ${name},\n\nકુળદેવી શ્રી ઉમિયા માતાજીની કૃપાથી\n\n◆ ચિ. દ્રષ્ટિ – ચિ. ભવ્ય · ગુરુવાર, ૧૧ ફેબ્રુઆરી ૨૦૨૭\n◆ ચિ. સાગર – ચિ. રિંકલ · શુક્રવાર, ૧૨ ફેબ્રુઆરી ૨૦૨૭\n\nના શુભલગ્ન પ્રસંગે આપને સહકુટુંબ પધારવા ભાવભર્યું આમંત્રણ.\nશુભ પ્રસંગની શરૂઆત: બુધવાર, ૧૦ ફેબ્રુઆરી · શ્રી રામજી મંદિર, સુંદરપુરા (બાયડ)\n\nઆપનું આમંત્રણ પત્ર, કાર્યક્રમ અને નકશો:\n${link}\n\n— ચોપડા પરિવાર`;
+    ? `🙏 Jai Shri Krishna 🙏\n\nDear ${name},\n\nWith the blessings of Kuldevi Shri Umiya Mataji, the Chopda family warmly invites you and your family to the weddings of\n\n💍 Drashti & Bhavya — Thursday, 11 February 2027\n💍 Sagar & Rinkal — Friday, 12 February 2027\n\n📍 Celebrations begin Wednesday, 10 February at Shri Ramji Mandir, Sundarpura (Bayad).\n\n💌 Your invitation, with the full schedule and directions:\n${link}\n\n— Chopda Parivar`
+    : `🙏 જય શ્રી કૃષ્ણ 🙏\n\nસ્નેહી સ્વજન શ્રી ${name},\n\nકુળદેવી શ્રી ઉમિયા માતાજીની કૃપાથી\n\n💍 ચિ. દ્રષ્ટિ – ચિ. ભવ્ય · ગુરુવાર, ૧૧ ફેબ્રુઆરી ૨૦૨૭\n💍 ચિ. સાગર – ચિ. રિંકલ · શુક્રવાર, ૧૨ ફેબ્રુઆરી ૨૦૨૭\n\nના શુભલગ્ન પ્રસંગે આપને સહકુટુંબ પધારવા ભાવભર્યું આમંત્રણ.\n📍 શુભ પ્રસંગની શરૂઆત: બુધવાર, ૧૦ ફેબ્રુઆરી · શ્રી રામજી મંદિર, સુંદરપુરા (બાયડ)\n\n💌 આપનું આમંત્રણ પત્ર, કાર્યક્રમ અને નકશો:\n${link}\n\n— ચોપડા પરિવાર`;
 }
-const waUrl = (name, l, phone) => "https://wa.me/" + (phone && phone.length === 10 ? "91" + phone : "") + "?text=" + encodeURIComponent(message(name, l));
+const waUrl = (name, l, phone) => "https://api.whatsapp.com/send?" + (phone && phone.length === 10 ? "phone=91" + phone + "&" : "") + "text=" + encodeURIComponent(message(name, l));
 function currentName(){ return $("#inName").value.replace(/\s+/g, " ").trim(); }
 function currentPhone(){ return $("#inPhone").value.replace(/\D/g, "").slice(-10); }
 function updatePreview(){
